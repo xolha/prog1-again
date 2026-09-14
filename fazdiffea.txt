@@ -1,0 +1,15 @@
+gcc main.c -o main
+
+mkdir -p output/main
+
+./main < input/visivel_1 > output/main/visivel_1
+./main < input/visivel_2 > output/main/visivel_2
+./main < input/visivel_3 > output/main/visivel_3
+./main < input/visivel_4 > output/main/visivel_4
+./main < input/visivel_5 > output/main/visivel_5
+
+diff output/visivel_1 output/main/visivel_1
+diff output/visivel_2 output/main/visivel_2
+diff output/visivel_3 output/main/visivel_3
+diff output/visivel_4 output/main/visivel_4
+diff output/visivel_5 output/main/visivel_5
