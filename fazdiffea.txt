@@ -7,9 +7,29 @@ mkdir -p output/main
 ./main < input/visivel_3 > output/main/visivel_3
 ./main < input/visivel_4 > output/main/visivel_4
 ./main < input/visivel_5 > output/main/visivel_5
+./main < input/visivel_6 > output/main/visivel_6
+./main < input/visivel_7 > output/main/visivel_7
+./main < input/visivel_8 > output/main/visivel_8
+./main < input/visivel_9 > output/main/visivel_9
+./main < input/visivel_10 > output/main/visivel_10
+./main < input/visivel_11 > output/main/visivel_11
+./main < input/visivel_12 > output/main/visivel_12
+./main < input/visivel_13 > output/main/visivel_13
+./main < input/visivel_14 > output/main/visivel_14
+./main < input/visivel_15 > output/main/visivel_15
 
 diff output/visivel_1 output/main/visivel_1
 diff output/visivel_2 output/main/visivel_2
 diff output/visivel_3 output/main/visivel_3
 diff output/visivel_4 output/main/visivel_4
 diff output/visivel_5 output/main/visivel_5
+diff output/visivel_6 output/main/visivel_6
+diff output/visivel_7 output/main/visivel_7
+diff output/visivel_8 output/main/visivel_8
+diff output/visivel_9 output/main/visivel_9
+diff output/visivel_10 output/main/visivel_10
+diff output/visivel_11 output/main/visivel_11
+diff output/visivel_12 output/main/visivel_12
+diff output/visivel_13 output/main/visivel_13
+diff output/visivel_14 output/main/visivel_14
+diff output/visivel_15 output/main/visivel_15
