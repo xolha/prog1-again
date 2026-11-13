@@ -1,0 +1,5 @@
+Bilhete 1: 0
+Bilhete 2: 0
+Bilhete 3: 0
+Bilhete 4: 0
+Nenhuma cola encontrada!

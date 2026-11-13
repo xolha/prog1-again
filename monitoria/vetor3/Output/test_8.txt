@@ -1,0 +1,6 @@
+Bilhete 1: 0
+Bilhete 2: 1
+Bilhete 3: 2
+Bilhete 4: 2
+Bilhete 5: 1
+Bilhete mais suspeito: 3

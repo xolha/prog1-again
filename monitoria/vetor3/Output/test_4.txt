@@ -1,0 +1,2 @@
+Bilhete 1: 1
+Bilhete mais suspeito: 1
