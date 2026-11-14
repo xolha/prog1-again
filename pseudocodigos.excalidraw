@@ -1,0 +1,51 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "uY4yuIfQAYhneUwj-bREe",
+      "type": "text",
+      "x": 95,
+      "y": 146,
+      "width": 364.759765625,
+      "height": 275,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 766857709,
+      "version": 169,
+      "versionNonce": 921469027,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1794681713310,
+      "link": null,
+      "locked": false,
+      "text": "se n == 1\n    printf IMPOSSIVEL\nse nao\n        for \n            se n[i] - n[i+1] > maiorDiff\n                maiorDiff = n[i]- n[i+1]\n\n        for \n            se n[i] - n[i+1] >= maiorDiff\n                printf i i+1\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "se n == 1\n    printf IMPOSSIVEL\nse nao\n        for \n            se n[i] - n[i+1] > maiorDiff\n                maiorDiff = n[i]- n[i+1]\n\n        for \n            se n[i] - n[i+1] >= maiorDiff\n                printf i i+1\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
