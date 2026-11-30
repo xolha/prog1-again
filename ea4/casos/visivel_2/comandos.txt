@@ -1,0 +1,8 @@
+INSERIR 23811 0.5 6.3 6.6 Joao Vitoria Pinheiro
+INSERIR 23091 4.3 7.5 6.5 Olivia Vitoria Costa
+LISTAR
+INSERIR 20580 8.6 2.7 9.0 Helena Vieira
+LISTAR
+LISTAR
+INSERIR 21618 4.7 2.9 7.1 Samuel Luiza Teixeira
+FIM

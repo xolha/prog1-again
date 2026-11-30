@@ -1,0 +1,4 @@
+INSERIR 26006 8.0 7.5 9.0 Felipe Costa
+INSERIR 26002 6.0 6.0 6.0 Bruno Lima
+LISTAR
+FIM

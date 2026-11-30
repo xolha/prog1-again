@@ -1,0 +1,12 @@
+INSERIR 27357 4.1 7.5 8.6 Tatiana Moreira
+INSERIR 22288 4.6 5.4 4.2 Ana Miguel Vieira
+LISTAR
+INSERIR 22972 5.0 9.3 3.8 Mariana Paulo Alves
+LISTAR
+LISTAR
+INSERIR 25725 4.6 4.1 6.9 Lucas Rocha
+INSERIR 23001 8.0 1.5 9.2 Arthur Clara Nunes
+INSERIR 20235 3.1 6.5 4.9 Igor Ribeiro
+LISTAR
+INSERIR 20724 3.3 1.2 5.8 Leonardo Henrique Lima
+FIM

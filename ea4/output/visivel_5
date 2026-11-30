@@ -1,0 +1,49 @@
+Total de alunos: 5
+25549 | Caio Vitoria Cardoso | 5.90
+24930 | Helena Correa | 4.07
+29557 | Helena Henrique Alves | 8.00
+22574 | Joao Miguel Pinheiro | 6.83
+22271 | Eduarda Miguel Martins | 6.07
+Total de alunos: 5
+25549 | Caio Vitoria Cardoso | 5.90
+24930 | Helena Correa | 4.07
+29557 | Helena Henrique Alves | 8.00
+22574 | Joao Miguel Pinheiro | 6.83
+22271 | Eduarda Miguel Martins | 6.07
+Aluno 25536 inserido
+Erro: matricula 22574 ja cadastrada
+Aluno 20351 inserido
+Aluno 20258 inserido
+Total de alunos: 8
+25549 | Caio Vitoria Cardoso | 5.90
+24930 | Helena Correa | 4.07
+29557 | Helena Henrique Alves | 8.00
+22574 | Joao Miguel Pinheiro | 6.83
+22271 | Eduarda Miguel Martins | 6.07
+25536 | Nicolas Clara Mendes | 8.00
+20351 | Pedro Vitoria Martins | 6.37
+20258 | Caio Luiza Araujo | 6.73
+Aluno 29117 inserido
+Aluno 22521 inserido
+Total de alunos: 10
+25549 | Caio Vitoria Cardoso | 5.90
+24930 | Helena Correa | 4.07
+29557 | Helena Henrique Alves | 8.00
+22574 | Joao Miguel Pinheiro | 6.83
+22271 | Eduarda Miguel Martins | 6.07
+25536 | Nicolas Clara Mendes | 8.00
+20351 | Pedro Vitoria Martins | 6.37
+20258 | Caio Luiza Araujo | 6.73
+29117 | Ana Vieira | 6.63
+22521 | Isabela Clara Ferreira | 3.33
+--- turma.txt ---
+25549 8.1 0.5 9.1 Caio Vitoria Cardoso
+24930 7.3 1.6 3.3 Helena Correa
+29557 6.8 9.1 8.1 Helena Henrique Alves
+22574 9.7 6.8 4.0 Joao Miguel Pinheiro
+22271 7.2 2.4 8.6 Eduarda Miguel Martins
+25536 7.5 8.6 7.9 Nicolas Clara Mendes
+20351 9.9 1.2 8.0 Pedro Vitoria Martins
+20258 3.5 7.1 9.6 Caio Luiza Araujo
+29117 9.8 5.2 4.9 Ana Vieira
+22521 2.9 1.9 5.2 Isabela Clara Ferreira

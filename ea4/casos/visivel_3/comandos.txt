@@ -1,0 +1,9 @@
+INSERIR 22565 4.0 7.0 6.7 Beatriz Henrique Barbosa
+INSERIR 24442 8.6 9.6 1.4 Bruno Martins
+LISTAR
+LISTAR
+LISTAR
+LISTAR
+LISTAR
+INSERIR 25255 5.9 0.4 9.3 Joao Henrique Teixeira
+FIM

@@ -1,0 +1,11 @@
+LISTAR
+LISTAR
+INSERIR 25536 7.5 8.6 7.9 Nicolas Clara Mendes
+INSERIR 22574 3.2 0.0 6.6 Gabriela Henrique Souza
+INSERIR 20351 9.9 1.2 8.0 Pedro Vitoria Martins
+INSERIR 20258 3.5 7.1 9.6 Caio Luiza Araujo
+LISTAR
+INSERIR 29117 9.8 5.2 4.9 Ana Vieira
+INSERIR 22521 2.9 1.9 5.2 Isabela Clara Ferreira
+LISTAR
+FIM

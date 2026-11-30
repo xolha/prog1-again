@@ -1,0 +1,10 @@
+LISTAR
+INSERIR 21825 7.0 6.4 2.9 Julia Vieira
+LISTAR
+INSERIR 23953 4.9 5.8 4.5 Manuela Pinheiro
+INSERIR 24261 5.0 7.4 7.2 Yasmin Paulo Cardoso
+INSERIR 27170 2.9 6.3 7.1 Felipe Paulo Nunes
+INSERIR 21966 7.0 2.6 9.6 Tatiana Luiza Moreira
+LISTAR
+LISTAR
+FIM

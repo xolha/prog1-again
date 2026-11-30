@@ -1,0 +1,43 @@
+Total de alunos: 4
+22468 | Tatiana Luiza Cardoso | 3.33
+23107 | Manuela Rocha | 4.47
+21966 | Pedro Clara Moreira | 5.77
+27756 | Lucas Paulo Correa | 3.77
+Aluno 21825 inserido
+Total de alunos: 5
+22468 | Tatiana Luiza Cardoso | 3.33
+23107 | Manuela Rocha | 4.47
+21966 | Pedro Clara Moreira | 5.77
+27756 | Lucas Paulo Correa | 3.77
+21825 | Julia Vieira | 5.43
+Aluno 23953 inserido
+Aluno 24261 inserido
+Aluno 27170 inserido
+Erro: matricula 21966 ja cadastrada
+Total de alunos: 8
+22468 | Tatiana Luiza Cardoso | 3.33
+23107 | Manuela Rocha | 4.47
+21966 | Pedro Clara Moreira | 5.77
+27756 | Lucas Paulo Correa | 3.77
+21825 | Julia Vieira | 5.43
+23953 | Manuela Pinheiro | 5.07
+24261 | Yasmin Paulo Cardoso | 6.53
+27170 | Felipe Paulo Nunes | 5.43
+Total de alunos: 8
+22468 | Tatiana Luiza Cardoso | 3.33
+23107 | Manuela Rocha | 4.47
+21966 | Pedro Clara Moreira | 5.77
+27756 | Lucas Paulo Correa | 3.77
+21825 | Julia Vieira | 5.43
+23953 | Manuela Pinheiro | 5.07
+24261 | Yasmin Paulo Cardoso | 6.53
+27170 | Felipe Paulo Nunes | 5.43
+--- turma.txt ---
+22468 4.0 5.8 0.2 Tatiana Luiza Cardoso
+23107 5.7 6.2 1.5 Manuela Rocha
+21966 7.2 5.2 4.9 Pedro Clara Moreira
+27756 5.5 4.3 1.5 Lucas Paulo Correa
+21825 7.0 6.4 2.9 Julia Vieira
+23953 4.9 5.8 4.5 Manuela Pinheiro
+24261 5.0 7.4 7.2 Yasmin Paulo Cardoso
+27170 2.9 6.3 7.1 Felipe Paulo Nunes

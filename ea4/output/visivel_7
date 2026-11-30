@@ -1,0 +1,62 @@
+Total de alunos: 4
+25682 | Eduarda Miguel Ferreira | 7.93
+27220 | Igor Luiza Alves | 5.03
+29136 | Heitor Paulo Barbosa | 6.93
+20659 | Julia Vitoria Lima | 8.20
+Erro: matricula 20659 ja cadastrada
+Total de alunos: 4
+25682 | Eduarda Miguel Ferreira | 7.93
+27220 | Igor Luiza Alves | 5.03
+29136 | Heitor Paulo Barbosa | 6.93
+20659 | Julia Vitoria Lima | 8.20
+Total de alunos: 4
+25682 | Eduarda Miguel Ferreira | 7.93
+27220 | Igor Luiza Alves | 5.03
+29136 | Heitor Paulo Barbosa | 6.93
+20659 | Julia Vitoria Lima | 8.20
+Aluno 25958 inserido
+Aluno 25740 inserido
+Aluno 26969 inserido
+Total de alunos: 7
+25682 | Eduarda Miguel Ferreira | 7.93
+27220 | Igor Luiza Alves | 5.03
+29136 | Heitor Paulo Barbosa | 6.93
+20659 | Julia Vitoria Lima | 8.20
+25958 | Mariana Miguel Cardoso | 6.47
+25740 | Tatiana Costa | 4.60
+26969 | Diego Clara Pereira | 5.23
+Total de alunos: 7
+25682 | Eduarda Miguel Ferreira | 7.93
+27220 | Igor Luiza Alves | 5.03
+29136 | Heitor Paulo Barbosa | 6.93
+20659 | Julia Vitoria Lima | 8.20
+25958 | Mariana Miguel Cardoso | 6.47
+25740 | Tatiana Costa | 4.60
+26969 | Diego Clara Pereira | 5.23
+Total de alunos: 7
+25682 | Eduarda Miguel Ferreira | 7.93
+27220 | Igor Luiza Alves | 5.03
+29136 | Heitor Paulo Barbosa | 6.93
+20659 | Julia Vitoria Lima | 8.20
+25958 | Mariana Miguel Cardoso | 6.47
+25740 | Tatiana Costa | 4.60
+26969 | Diego Clara Pereira | 5.23
+Aluno 27408 inserido
+Total de alunos: 8
+25682 | Eduarda Miguel Ferreira | 7.93
+27220 | Igor Luiza Alves | 5.03
+29136 | Heitor Paulo Barbosa | 6.93
+20659 | Julia Vitoria Lima | 8.20
+25958 | Mariana Miguel Cardoso | 6.47
+25740 | Tatiana Costa | 4.60
+26969 | Diego Clara Pereira | 5.23
+27408 | Pedro Pereira | 4.07
+--- turma.txt ---
+25682 7.8 7.6 8.4 Eduarda Miguel Ferreira
+27220 0.6 9.9 4.6 Igor Luiza Alves
+29136 9.2 9.0 2.6 Heitor Paulo Barbosa
+20659 9.0 6.0 9.6 Julia Vitoria Lima
+25958 4.5 7.6 7.3 Mariana Miguel Cardoso
+25740 2.7 5.8 5.3 Tatiana Costa
+26969 2.2 4.5 9.0 Diego Clara Pereira
+27408 9.2 1.4 1.6 Pedro Pereira

@@ -1,0 +1,67 @@
+Aluno 27357 inserido
+Aluno 22288 inserido
+Total de alunos: 10
+26627 | Samuel Teixeira | 3.10
+23766 | Beatriz Rocha | 8.27
+25056 | Gabriela Mendes | 8.73
+26807 | Tatiana Paulo Teixeira | 6.80
+20570 | Felipe Alves | 4.80
+29047 | Leonardo Pinheiro | 6.67
+20235 | Leonardo Araujo | 7.23
+22972 | Vitor Clara Pereira | 5.77
+27357 | Tatiana Moreira | 6.73
+22288 | Ana Miguel Vieira | 4.73
+Erro: matricula 22972 ja cadastrada
+Total de alunos: 10
+26627 | Samuel Teixeira | 3.10
+23766 | Beatriz Rocha | 8.27
+25056 | Gabriela Mendes | 8.73
+26807 | Tatiana Paulo Teixeira | 6.80
+20570 | Felipe Alves | 4.80
+29047 | Leonardo Pinheiro | 6.67
+20235 | Leonardo Araujo | 7.23
+22972 | Vitor Clara Pereira | 5.77
+27357 | Tatiana Moreira | 6.73
+22288 | Ana Miguel Vieira | 4.73
+Total de alunos: 10
+26627 | Samuel Teixeira | 3.10
+23766 | Beatriz Rocha | 8.27
+25056 | Gabriela Mendes | 8.73
+26807 | Tatiana Paulo Teixeira | 6.80
+20570 | Felipe Alves | 4.80
+29047 | Leonardo Pinheiro | 6.67
+20235 | Leonardo Araujo | 7.23
+22972 | Vitor Clara Pereira | 5.77
+27357 | Tatiana Moreira | 6.73
+22288 | Ana Miguel Vieira | 4.73
+Aluno 25725 inserido
+Aluno 23001 inserido
+Erro: matricula 20235 ja cadastrada
+Total de alunos: 12
+26627 | Samuel Teixeira | 3.10
+23766 | Beatriz Rocha | 8.27
+25056 | Gabriela Mendes | 8.73
+26807 | Tatiana Paulo Teixeira | 6.80
+20570 | Felipe Alves | 4.80
+29047 | Leonardo Pinheiro | 6.67
+20235 | Leonardo Araujo | 7.23
+22972 | Vitor Clara Pereira | 5.77
+27357 | Tatiana Moreira | 6.73
+22288 | Ana Miguel Vieira | 4.73
+25725 | Lucas Rocha | 5.20
+23001 | Arthur Clara Nunes | 6.23
+Aluno 20724 inserido
+--- turma.txt ---
+26627 8.7 0.5 0.1 Samuel Teixeira
+23766 8.9 7.6 8.3 Beatriz Rocha
+25056 9.7 8.8 7.7 Gabriela Mendes
+26807 5.2 9.3 5.9 Tatiana Paulo Teixeira
+20570 3.3 3.7 7.4 Felipe Alves
+29047 4.3 9.3 6.4 Leonardo Pinheiro
+20235 6.1 6.4 9.2 Leonardo Araujo
+22972 2.9 8.1 6.3 Vitor Clara Pereira
+27357 4.1 7.5 8.6 Tatiana Moreira
+22288 4.6 5.4 4.2 Ana Miguel Vieira
+25725 4.6 4.1 6.9 Lucas Rocha
+23001 8.0 1.5 9.2 Arthur Clara Nunes
+20724 3.3 1.2 5.8 Leonardo Henrique Lima
