@@ -13,7 +13,7 @@ int main(){
 
     scanf("%d", &N);
 
-    int x, y, acertou = 0;;
+    int x, y;
     for(k = 0; k < N; k++){
         scanf("%d %d", &x, &y);
 
